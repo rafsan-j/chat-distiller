@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* @plugin "@tailwindcss/typography"; */
+
+/* Ensure math equations don't get washed out */
+.katex {
+  color: inherit !important;
+}
+
+/* Base styles that allow theme switching */
+body {
+  background-color: #fafafa;
+  color: #18181b;
+  transition: background-color 300ms, color 300ms;
+}
+
+:is(.dark body) {
+  background-color: #08080a;
+  color: #f4f4f5;
+}
